@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Câu lạc bộ Văn Nghệ</title>
+
+<link rel="stylesheet" href="main.css">
+<link rel="stylesheet" href="main.js">
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>CÂU LẠC BỘ VĂN NGHỆ</h1>
+
+<div class="image-slider">
+
+<button class="prev">&#10094;</button>
+
+<img id="slider-img" src="https://sf-static.upanhlaylink.com/img/image_20260323f245a598f47cc0b0bdb34629bf4e0b26.jpg" alt="631206409_790721454075255_2822070541864102049_n.jpg" 
+data-img1="https://sf-static.upanhlaylink.com/img/image_20260323f245a598f47cc0b0bdb34629bf4e0b26.jpg" alt="631206409_790721454075255_2822070541864102049_n.jpg"
+data-img2="https://sf-static.upanhlaylink.com/img/image_20260323a92a6df5dda842eefc5ce9d571a8dd30.jpg" alt="589931421_727437170403684_6975202894675112415_n.jpg"
+data-img3="https://sf-static.upanhlaylink.com/img/image_2026032351c3dde27f9bf9b15e8d111a8414a397.jpg" alt="542753895_660954880385247_8950327440466994098_n.jpg"
+data-img4="https://sf-static.upanhlaylink.com/img/image_20260323400a0cd16c1dfeddfe7008fb960faa7a.jpg" alt="482328224_517609391386464_8632944651156148474_n.jpg"
+data-img5="https://sf-static.upanhlaylink.com/img/image_20260323675796cbac2c7e3336ecc58926f036f4.jpg" alt="482322662_517609541386449_2474784403294650761_n.jpg"
+data-img6="https://sf-static.upanhlaylink.com/img/image_20260323cf6976c9435bcde02883413a034374b4.jpg" alt="481905291_516974891449914_8721034205203206108_n.jpg" width="550" height="500">
+
+<button class="next">&#10095;</button>
+
+</div>
+<button class="join-btn" onclick="openPopup()">Tham gia ngay</button>
+
+</section>
+
+
+
+
+
+
+<div id="register-popup" class="popup">
+<div class="popup-box">
+
+<h2>Đăng ký tham gia CLB Văn Nghệ</h2>
+
+<label>Bạn tên là gì?</label>
+<input type="text" placeholder="Nhập tên của bạn">
+
+<label>Bạn muốn tham gia ở vị trí nào?</label>
+<input type="text" placeholder="Hát, nhảy, múa...">
+
+<label>Bạn đã từng tham gia hoạt động văn nghệ chưa?</label>
+<input type="text" placeholder="Có / Chưa">
+
+<label>Bạn có thể dành thời gian tập luyện vào khi nào?</label>
+<input type="text" placeholder="Ví dụ: Chiều thứ 5">
+
+<label>Bạn thích thể loại nhạc nào?</label>
+<input type="text" placeholder="Ví dụ: Pop">
+
+<label>Bạn có năng khiếu đặc biệt nào không?</label>
+<input type="text" placeholder="Ví dụ: Beatbox">
+
+<button class="submit-btn" onclick="submitForm()">Gửi đăng ký</button>
+<button class="close-btn" onclick="closePopup()">Đóng</button>
+
+</div>
+</div>
+
+<div id="success-popup" class="popup">
+<div class="popup-box success-box">
+
+<h2>Đăng ký thành công 🎉</h2>
+
+<p>
+Thông tin mà bạn đăng kí sẽ được duyệt và xem xét 
+trong thời gian ngắn nhất.
+</p>
+
+<button class="close-btn" onclick="closeSuccess()">Đóng</button>
+
+</div>
+</div>
+
+
+
+
+
+
+
+
+<!-- SECTION -->
+
+<section class="content">
+
+<div class="card">
+<h2 class="accordion-title">1.Tên câu lạc bộ🥰🥰</h2>
+<div class="accordion-content"><p>
+Đây là Câu lạc bộ Văn Nghệ của trường. Nơi tập hợp các học sinh yêu thích ca hát, nhảy múa, diễn kịch và các hoạt động nghệ thuật.
+ Là một trong những câu lạc bộ sôi nổi và được nhiều học sinh tham gia.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+<h2 class="accordion-title"> 2.Mục đích🤩🤩🤩</h2>
+<div class="accordion-content">
+    <p>
+<ul>
+<li>Tạo sân chơi lành mạnh cho học sinh yêu thích nghệ thuật.</li>
+<li>Phát triển năng khiếu và niềm đam mê văn nghệ.</li>
+<li>Giúp học sinh rèn luyện sự tự tin khi đứng trước đám đông.</li>
+<li>Góp phần làm phong phú các hoạt động văn hóa của trường.</li>
+</ul>
+    </p>
+
+</div>
+
+</div>
+
+ 
+<div class="card">
+<h2 class="accordion-title">3. Hoạt động chính😆👌</h2>
+<div class="accordion-content"><p>
+<ul>
+<li>Luyện tập ca hát: đơn ca, song ca, tốp ca. </li>
+<li>Luyện tập nhảy, múa hiện đại và múa tập thể.</li>
+<li>Tập diễn kịch, tiểu phẩm vui nhộn hoặc giáo dục.</li>
+<li>Biểu diễn trong lễ khai giảng, 20/11, Tết, tổng kết năm học.</li>
+<li>Giao lưu văn nghệ giữa các lớp và câu lạc bộ.</li>
+<li>Tham gia các hội thi văn nghệ của trường và địa phương.</li>
+<img src="https://sf-static.upanhlaylink.com/img/image_20260323846647cb7839f947f30027b131ae9a1d.jpg" alt="481278630_514474218366648_565737469188811433_n.jpg" width="650" height="600">
+<img src="https://sf-static.upanhlaylink.com/img/image_202603238a7a9d7067ac4b993567d619e4ac1b13.jpg" alt="476612701_497010783446325_1147084955339321898_n.jpg" width="650" height="600">
+</ul>
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="card">
+<h2 class="accordion-title">4. Lợi ích khi tham gia🤑🤑🤑</h2>
+<div class="accordion-content"><p>
+<ul>
+<li>Phát triển tài năng và sự tự tin.</li>
+<li>Rèn luyện kỹ năng làm việc nhóm.</li>
+<li>Kết bạn với nhiều bạn có cùng sở thích.</li>
+<li>Tham gia nhiều chương trình và cuộc thi.</li>
+</ul>
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+<h2 class="accordion-title">5. Đối tượng tham gia👩👶👦</h2>
+<div class="accordion-content"><p>
+<ul>
+<li>Tất cả học sinh trong trường.</li>
+<li>Những bạn yêu thích nghệ thuật.</li>
+<li>Những bạn muốn học hỏi và phát triển tài năng.</li>
+</ul>
+<p><img src="https://sf-static.upanhlaylink.com/img/image_202603230385eb745d0103d28fcfa7244176e388.jpg" alt="630133111_790722174075183_9149125759855349288_n.jpg" height="800" width="1800"></p>
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+<h2 class="accordion-title">6. Thời gian sinh hoạt⏰⏰</h2>
+<div class="accordion-content"><p>
+Sinh hoạt định kỳ mỗi tuần theo lịch của câu lạc bộ.
+</p>
+<p>Tăng cường luyện tập trước các chương trình lớn.</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+<h2 class="accordion-title">7. Lời mời📢📢</h2>
+<div class="accordion-content">
+<p>
+Câu lạc bộ Văn Nghệ luôn chào đón các bạn học sinh tham gia.
+</p>
+<p>Hãy cùng nhau sáng tạo, luyện tập và thể hiện tài năng.
+</p>
+<p>Cùng mang đến nhiều tiết mục đặc sắc cho trường.</p>
+
+</div>
+
+</div>
+
+
+
+
+</section>
+
+
+<script>
+
+/* hero animation */
+
+gsap.from(".left",{x:-400,opacity:0,duration:1.5})
+gsap.from(".right",{x:400,opacity:0,duration:1.5})
+gsap.from("h1",{y:-200,opacity:0,duration:1})
+
+/* scroll animation */
+
+const cards=document.querySelectorAll(".card")
+
+window.addEventListener("scroll",()=>{
+
+cards.forEach(card=>{
+
+const top=card.getBoundingClientRect().top
+
+if(top<window.innerHeight-100){
+
+gsap.to(card,{
+opacity:1,
+y:0,
+duration:1
+})
+
+}
+
+})
+
+})
+
+
+/* particles */
+
+for(let i=0;i<25;i++){
+
+let p=document.createElement("div")
+
+p.className="particle"
+
+p.style.left=Math.random()*100+"%"
+p.style.top=Math.random()*100+"%"
+
+p.style.animationDuration=(4+Math.random()*4)+"s"
+
+document.body.appendChild(p)
+
+}
+
+</script>
+
+</body>
+</html>
+<script src="main.js"></script>
+
+
+
+
+
+<section class="contact-box">
+
+<h2>Đội ngũ thực hiện</h2>
+
+<div class="contact-item">
+<span class="icon">📘</span>
+<span class="text">Câu lạc bộ Nghệ Thuật trường THPT Võ Lai</span>
+</div>
+
+<div class="contact-item">
+<span class="icon">📍</span>
+<span class="text">Nhóm: NO.1, Class 12a2</span>
+</div>
+
+<div class="contact-item">
+<span class="icon">📦</span>
+<span class="text">Người phụ trách nội dung:  Phú Hào, Khánh Hà, Mỹ Hạnh, Xuân Điểm, Trúc Quỳnh, Thanh Tuyền, Ngọc Sương.
+</span>
+</div>
+
+<div class="contact-item">
+<span class="icon">✉</span>
+<span class="text">Email: nguyenphuhaocc@gmail.com</span>
+</div>
+
+<div class="contact-item">
+<span class="icon">📞</span>
+<span class="text">SĐT:0379655685</span>
+</div>
+
+</section>
+
+
+
